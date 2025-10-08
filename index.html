@@ -1,41 +1,18 @@
-<!doctype html>
-<html lang="pt">
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>TO-LIST APP</title>
+    <title>Todo List</title>
     <link rel="stylesheet" href="src/style.css">
-    <link rel="icon" type="image" href="images.png">
 </head>
 <body>
-    <header>
-        <h1>TO-DO LIST</h1>
-    </header>
-    <main class="container">
-    <ul>
-        <li id="inpu-camp">
-            <input type="text" placeholder="Nova tarefa...">
-        </li>
-    </ul>
-    <button class="button" id="add-task"> <img src="/src/icons/add_circle_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" class="img-add-line"></button><!--Button add nex task-->
-    <h2>Tasks:</h2>
-        <ul id="tasks">
-            <li>
-                <button class="button" id="click-task"><img src="src/icons/radio_button_unchecked_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" class="img-radio"></button>Task <button class="button" id="delete-task"><img src="src/icons/delete_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"></button>
-            </li>
-        </ul>
-    <h2>Done:</h2>
-        <ul>
-            <li>
-                <button class="button" id="cheack-task"><img src="src/icons/check_circle_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" class="img-radio"></button><del>Task</del>
-            </li>
-        </ul>
-    </main>
-    <footer>
-        <p>&copy; Ricardo Kassoma. Todos os direitos reservados.</p>
-        <h4>Mais informações de contacto:</h4>
-        <a href="https://my-site-fawn-psi.vercel.app/" target="_blank">Site Pessoal</a>
-    </footer>
-    <script src="main.js" async></script>
+<div class="container">
+    <div class="todo-card">
+        <ul class="todo-list" id="taskList"></ul>
+    </div>
+    <input type="text" id="taskInput" placeholder="Adicione uma tarefa"> <!-- Confirme este ID -->
+    <button class="add-button" id="addButton">+</button>
+</div>
+<script src="main.js"></script> <!-- Script no final do body -->
 </body>
 </html>

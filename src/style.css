@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #6b48ff, #d66eff); /* Fundo gradiente roxo */
+    font-family: 'Arial', sans-serif;
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+    width: 300px; /* Largura fixa baseada na imagem */
+}
+
+.todo-card {
+    background: #ffffff;
+    width: 100%;
+    border-radius: 15px; /* Bordas arredondadas */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Sombra suave */
+    overflow: hidden;
+    padding: 10px; /* Espaçamento interno */
+}
+
+.todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.todo-list li {
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #333333;
+}
+
+.todo-list li input[type="checkbox"] {
+    margin-right: 10px;
+    cursor: pointer;
+    appearance: none; /* Remove estilo padrão */
+    width: 18px;
+    height: 18px;
+    border: 2px solid #6b48ff; /* Borda roxa */
+    border-radius: 4px;
+    position: relative;
+    outline: none;
+}
+
+.todo-list li input[type="checkbox"]:checked {
+    background-color: #6b48ff; /* Fundo roxo quando marcado */
+    border-color: #6b48ff;
+}
+
+.todo-list li input[type="checkbox"]:checked::after {
+    content: '✔'; /* Marca de check */
+    color: white;
+    font-size: 12px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.todo-list li input[type="checkbox"]:checked + span {
+    text-decoration: line-through;
+    color: #888888;
+}
+
+/* Estilizar o input de texto */
+#taskInput {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px; /* Espaçamento acima do input */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box; /* Inclui padding na largura */
+    outline: none;
+}
+
+#taskInput::placeholder {
+    color: #888; /* Cor do placeholder */
+}
+
+/* Posicionar o botão abaixo do input */
+.add-button {
+    position: absolute;
+    bottom: -40px; /* Ajuste para ficar abaixo do input */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #ff9f55; /* Cor laranja */
+    border: none;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.add-button:hover {
+    background-color: #ff8533;
+}

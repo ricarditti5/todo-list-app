@@ -1,18 +1,24 @@
-//Declaração de Variaveis
-const newTask = document.getElementById("add-task");
-const clickTask = document.getElementById('click-task')
-const delTask = document.getElementById('delete-task');
-const taskInput = document.getElementById('input-camp');
-//Funções
-function addTask(){
-let inputTask = document.createElement('li');
-    inputTask.addEventListener('keypress', function (){
-    document.getElementById('tasks').appendChild(inputTask)
+//atribui a tasks a classe do input
+const tasks = document.getElementById('taskInput');
+//atribui a addTasks a classe do botão
+const addTasks = document.getElementById('add-button');
 
-    })
-} //Esta função serve para criar e adiconar novas tasks
+//serve para verificar caso não tenha dados no input
+async function verifyData(){
+    const paragrafo = document.createElement('p');
+    paragrafo.className('todo-list')
+    try{
+        if(tasks.textContent === ' '){
+            paragrafo.innerHTML = 'Adicione a tua primeira tarefa';
+        }
+    }
+    catch(error){
+        console.log(`Erro na função ${error}`);
+    }
+    document.appendChild(paragrafo);
+}
 
-
-//Chamada das funções
-
-newTask.addEventListener('click', addTask);
+//Botão para adiconar as Tasks
+addTasks.addEventListener('click',()=>{
+    verifyData();
+})
